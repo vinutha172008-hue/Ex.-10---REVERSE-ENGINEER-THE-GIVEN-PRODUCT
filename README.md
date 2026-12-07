@@ -32,11 +32,17 @@
 
 ## Input:
 
+<img width="960" height="641" alt="Screenshot 2026-12-08 045653" src="https://github.com/user-attachments/assets/fc1df78d-ae9e-4f31-9788-c927d968f701" />
+
+
 ### Output:
 
+<img width="845" height="812" alt="Screenshot 2026-12-08 045708" src="https://github.com/user-attachments/assets/43dcf928-fe54-401e-a623-e3fa93da3ac6" />
 
-### Name:
-### Register Number:
+
+
+### Name: vinutha v
+### Register Number: 212225230306
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
