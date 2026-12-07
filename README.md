@@ -32,7 +32,7 @@
 
 ## Input:
 
-<img width="845" height="812" alt="Screenshot 2026-12-08 045708" src="https://github.com/user-attachments/assets/43dcf928-fe54-401e-a623-e3fa93da3ac6" /**
+<img width="845" height="812" alt="Screenshot 2026-12-08 045708" src="https://github.com/user-attachments/assets/43dcf928-fe54-401e-a623-e3fa93da3ac6" />
 
 
 ### Output:
